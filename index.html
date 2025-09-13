@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Romanos 5:1 / Web Cassette para More 😊</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="cassete.ico" type="image/x-icon">
+</head>
+<body>
+
+    <div class="player" role="region" aria-label="Reproductor de música">
+    <img src="Portada-Photoroom.png" alt="Portada del álbum" class="cover">
+
+    <div id="youtube-player"></div>
+
+    <ul id="playlist" role="listbox" aria-label="Lista de canciones" tabindex="0">
+      <li data-video-id="5ciGJZHDNQk" class="active" role="option" aria-selected="true">Santo por siempre</li>
+      <li data-video-id="9khH4zemXL4" role="option" aria-selected="false">1000 pedazos</li>
+      <li data-video-id="uUuLCwFFiAk" role="option" aria-selected="false">Por la fé</li>
+
+      <li data-video-id="GJ4bKD4MLe4" role="option" aria-selected="false">Por mí bien</li>
+      <li data-video-id="ufSWe02SMBc" role="option" aria-selected="false">Tú no me vas a dejar</li>
+      <li data-video-id="8Pdmr2O4gyE" role="option" aria-selected="false">Girasol</li>
+      <li data-video-id="IGCaBLvtiGI" role="option" aria-selected="false">Socorro</li>
+      <li data-video-id="TsapFMYF3wg" role="option" aria-selected="false">No hay condena</li>
+      
+    </ul>
+
+    <button id="voiceBtn">Decí el nombre de la canción ❤️</button>
+    <p id="status" aria-live="polite"></p>
+  </div>
+
+  <!-- API de YouTube -->
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

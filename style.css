@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f0f0f0;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.player {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+}
+
+.cover {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+audio {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+ul#playlist {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 15px;
+}
+
+ul#playlist li {
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+ul#playlist li:hover {
+  background: #da4c0b;
+}
+
+ul#playlist li.active {
+  background: #da4c0b;
+  font-weight: bold;
+}
+
+#voiceBtn {
+  padding: 10px 15px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #da4c0b;
+  color: #fff;
+}
+
+#voiceBtn:hover {
+  background: #367a87;
+}
+
+#status {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #333;
+}
+#youtube-player {
+  width: 100%;
+  height: 200px; /* podés ajustar */
+  margin-bottom: 15px;
+}
